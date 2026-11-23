@@ -85,6 +85,8 @@ author_profile: true
   }
 </style>
 
+<p>In my spare time, I enjoy bouldering/climbing  🧗, Olympic recurve archery 🏹, and board games 🎲.</p>
+
 <section class="life-section">
   <h2>Nova the cat</h2>
   <p>A small corner for my cat Nova, who brings a different kind of gravity to my life.</p>
