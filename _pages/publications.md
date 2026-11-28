@@ -20,7 +20,9 @@ First-author and Major-contribution Papers
 Other Contributing-author Papers
 --------------------------------
 
-- Buchner, J., et al. (2026). A Large Population of Over-massive Black Hole Quasars at $z=0.3$–$0.8$ Revealed by eROSITA. arXiv preprint, arXiv:2603.22425.
+- Buchner, J., et al. (2026). A Large Population of Overmassive Black Hole Quasars at $z=0.3$–$0.8$ Revealed by eROSITA. *Astronomy & Astrophysics*, 713, A11.
+- Brink, J., et al. (2026). SRG/eROSITA X-ray Selected Cataclysmic Variable Candidates Observed in SDSS-V DR20. arXiv preprint, arXiv:2607.27960.
+- SDSS Collaboration, et al. (2026). The Twentieth Data Release of the Sloan Digital Sky Survey: First All-Sky BOSS Spectra, eROSITA-SDSS-V Mapper Coordinated Observations, and a Preview of the Local Volume Mapper. arXiv preprint, arXiv:2607.26149.
 - SDSS Collaboration, et al. (2026). The Nineteenth Data Release of the Sloan Digital Sky Survey. *The Astrophysical Journal Supplement Series*, 285(1), 9.
 - Aydar, C., et al. (2026). Robust Active Galactic Nucleus and Host-galaxy Decomposition in Optical Spectral Fitting. *Astronomy & Astrophysics*, 710, A141.
 - Zhao, X., et al. (2026). Transient Relativistic Iron Emission Line from an X-ray Flaring Supermassive Black Hole. *The Astrophysical Journal*, 1000(1), 28.
@@ -28,8 +30,9 @@ Other Contributing-author Papers
 - Kollmeier, J. A., et al. (2026). Sloan Digital Sky Survey V. Pioneering Panoptic Spectroscopy. *The Astronomical Journal*, 171(1), 52.
 - Zhao, X., et al. (2025). Fast X-ray Variability from the Coronae of Supermassive Black Holes. *The Astrophysical Journal Letters*, 995(2), L72.
 - Cheng, X., et al. (2025). Quest for a Coherent Definition of Weak-line Quasars and Its Physical Implications. *The Astrophysical Journal*, 994(2), 213.
-- Nandra, K., Waddell, S. G. H., Liu, T., Buchner, J., Dwelly, T., Salvato, M., et al. (2025). The eROSITA Final Equatorial Depth Survey (eFEDS)-The hard X-ray selected sample. *Astronomy & Astrophysics*, 693, A212.
-- Waddell, S. G., Nandra, K., Buchner, J., **Wu, Q.**, Shen, Y., Arcodia, R., et al. (2024). The eROSITA Final Equatorial Depth Survey (eFEDS): Complex absorption and soft excesses in hard X-ray-selected active galactic nuclei. *Astronomy & Astrophysics*, 690, A132.
-- Musiimenta, B., Brusa, M., Liu, T., Salvato, M., Buchner, J., Igo, Z., et al. (2023). A new discovery space opened by eROSITA-Ionised AGN outflows from X-ray selected samples. *Astronomy & Astrophysics*, 679, A84.
-- Cheng, S., Yu, H. R., Inman, D., Liao, Q., **Wu, Q.**, & Lin, J. (2020). CUBE: Towards an Optimal Scaling of Cosmological N-body Simulations. In *2020 20th IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing (CCGRID)* (pp. 685-690). IEEE.
-- Wen, J., Long, X., Zheng, X., An, Y., Cai, Z., Cang, J., et al. (2019). GRID: a student project to monitor the transient gamma-ray sky in the multi-messenger astronomy era. *Experimental Astronomy*, 48, 77-95.
+- Negrete, C. A., et al. (2025). SDSS-V Black Hole Mapper: The Index Diagram as a Tool to Disentangle the Influence of the Host Galaxy in Quasar Spectra. *Monthly Notices of the Royal Astronomical Society*, 543(4), 4272–4285.
+- Nandra, K., et al. (2025). The eROSITA Final Equatorial Depth Survey (eFEDS): The Hard X-ray Selected Sample. *Astronomy & Astrophysics*, 693, A212.
+- Waddell, S. G. H., et al. (2024). The eROSITA Final Equatorial Depth Survey (eFEDS): Complex Absorption and Soft Excesses in Hard X-ray-selected Active Galactic Nuclei. *Astronomy & Astrophysics*, 690, A132.
+- Musiimenta, B., et al. (2023). A New Discovery Space Opened by eROSITA: Ionised AGN Outflows from X-ray Selected Samples. *Astronomy & Astrophysics*, 679, A84.
+- Cheng, S., et al. (2020). CUBE: Towards an Optimal Scaling of Cosmological N-body Simulations. In *2020 20th IEEE/ACM International Symposium on Cluster, Cloud and Internet Computing (CCGRID)* (pp. 685–690). IEEE.
+- Wen, J., et al. (2019). GRID: A Student Project to Monitor the Transient Gamma-ray Sky in the Multi-messenger Astronomy Era. *Experimental Astronomy*, 48, 77–95.
