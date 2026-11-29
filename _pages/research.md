@@ -8,6 +8,14 @@ redirect_from:
 ---
 
 <style>
+  .research-jump-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    margin: 0 0 1.5rem;
+    font-size: 0.9rem;
+  }
+
   .research-section {
     border-top: 1px solid #d0d7de;
     margin-top: 2.4rem;
@@ -152,12 +160,20 @@ redirect_from:
   }
 </style>
 
+<nav class="research-jump-links" aria-label="Jump to research sections">
+  <span>Explore by topic:</span>
+  <a href="#quasar-surveys">Quasar surveys</a>
+  <a href="#agn-photoionization">AGN photoionization</a>
+  <a href="#black-hole-binaries">Black hole binaries</a>
+  <a href="#cosmological-simulations">Cosmological simulations</a>
+</nav>
+
 <figure class="research-buzzwords">
   <img src="{{ '/images/research-buzzwords.png' | relative_url }}" alt="Word cloud of research topics from papers involving Qiaoya Wu">
   <figcaption>Here's a word cloud of some research buzzwords from papers that I am involved in.</figcaption>
 </figure>
 
-<section class="research-section" markdown="1">
+<section class="research-section" id="quasar-surveys" markdown="1">
 
 Quasar Spectral Survey Analysis
 ------
@@ -174,7 +190,7 @@ In [Wu & Shen (2022)](https://iopscience.iop.org/article/10.3847/1538-4365/ac9ea
 We performed visual inspection and measured spectral properties for 82,363 quasars observed in SDSS DR19. [The value-added catalog](https://data.sdss.org/sas/dr19/vac/bhm/qso-properties/1.0.1/) is available through SDSS and related files through [Github repo](https://github.com/QiaoyaWu/SDSSV_DR19_QSO_VAC).
 
 #### SDSS-V DR20Q
-The SDSS DR20 quasar spectral property catalog provides uniform measurements of the spectral properties and derived physical parameters for 243,258 quasars observed by the SDSS-V Black Hole Mapper in DR20. [The value-added catalog](https://skyserver.sdss.org/dr20/MoreTools/browser?table=DR20Q_prop) is publicly available.
+The SDSS DR20 quasar spectral property catalog provides uniform measurements of the spectral properties and derived physical parameters for 243,258 quasars observed by the SDSS-V Black Hole Mapper in DR20. [The value-added catalog](https://data.sdss.org/sas/dr20/vac/bhm/qso-properties/1.1.0/) is publicly available.
 
 </div>
 <figure class="research-feature__figure">
@@ -202,7 +218,7 @@ In [Wu & Shen (2026)](https://arxiv.org/abs/2610.31416), we present a value-adde
 
 </section>
 
-<section class="research-section" markdown="1">
+<section class="research-section" id="agn-photoionization" markdown="1">
 
 AGN Line-Emitting Region Photoionization
 ------
@@ -241,7 +257,7 @@ In [Wu et al. (2026)](https://arxiv.org/abs/2606.00992), we extend this approach
 
 </section>
 
-<section class="research-section" markdown="1">
+<section class="research-section" id="black-hole-binaries" markdown="1">
 
 Black Hole Binary Dynamics
 ------
@@ -259,7 +275,7 @@ Stellar-mass black holes in X-ray binaries provide important constraints on bina
 
 </section>
 
-<section class="research-section" markdown="1">
+<section class="research-section" id="cosmological-simulations" markdown="1">
 
 Cosmological N-body Simulation
 ------
