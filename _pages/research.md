@@ -171,7 +171,10 @@ Large spectroscopic surveys have transformed the study of quasars and active gal
 In [Wu & Shen (2022)](https://iopscience.iop.org/article/10.3847/1538-4365/ac9ead), we measured spectral properties for the 750,414 quasars in the SDSS Data Release 16 Quasar (DR16Q) catalog (Lyke et al. 2020). This sample spans broad ranges in redshift ($0.1\lesssim z\lesssim 6$) and luminosity ($44\lesssim \log{L_{\rm bol}/{\rm erg\, s^{-1}} \lesssim 48}$). Following established approaches (e.g., Shen et al. 2011, 2019), we fit each spectrum with a global continuum and emission-line model using the public PyQSOFIT package (Guo et al. 2018), with minor, well-documented adjustments to the fitting constraints. The input parameter file and reproducible workflow are available in [our GitHub repository](https://github.com/QiaoyaWu/sdss4_dr16q_tutorial).
 
 #### SDSS-V DR19Q
-We also performed visual inspection and measured spectral properties for 82,363 quasars observed in SDSS DR19. [The value-added catalog](https://www.sdss.org/dr19/data_access/value-added-catalogs/?vac_id=10009) is publicly available through SDSS.
+We performed visual inspection and measured spectral properties for 82,363 quasars observed in SDSS DR19. [The value-added catalog](https://data.sdss.org/sas/dr19/vac/bhm/qso-properties/1.0.1/) is available through SDSS and related files through [Github repo](https://github.com/QiaoyaWu/SDSSV_DR19_QSO_VAC).
+
+#### SDSS-V DR20Q
+The SDSS DR20 quasar spectral property catalog provides uniform measurements of the spectral properties and derived physical parameters for 243,258 quasars observed by the SDSS-V Black Hole Mapper in DR20. [The value-added catalog](https://skyserver.sdss.org/dr20/MoreTools/browser?table=DR20Q_prop) is publicly available.
 
 </div>
 <figure class="research-feature__figure">
