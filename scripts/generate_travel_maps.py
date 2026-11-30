@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.request import urlopen
 from xml.sax.saxutils import escape, quoteattr
 
-from shapely.geometry import shape
+from shapely.geometry import MultiPolygon, shape
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -60,13 +60,25 @@ def geometry_path(geom, project):
 def map_svg(title, description, features, key, highlights, bounds, height=540):
     width = 1000
     left, bottom, right, top = bounds
-    usable_width, usable_height = 920, height - 100
+    usable_width, usable_height = 920, 330 if title == "United States" else height - 100
     scale = min(usable_width / (right - left), usable_height / (top - bottom))
     ox = (width - (right - left) * scale) / 2
     oy = 65 + (usable_height - (top - bottom) * scale) / 2
 
     def project(lon, lat):
         return ox + (lon - left) * scale, oy + (top - lat) * scale
+
+    def inset_project(name):
+        if name == "Alaska":
+            def project_alaska(lon, lat):
+                lon = lon - 360 if lon > 0 else lon
+                return 55 + (lon + 180) * 5.1, 415 + (72 - lat) * 5.1
+            return project_alaska
+        if name == "Hawaii":
+            def project_hawaii(lon, lat):
+                return 375 + (lon + 161) * 18.5, 450 + (23 - lat) * 18.5
+            return project_hawaii
+        return project
 
     map_id = title.lower().replace(" ", "-")
     items = [
@@ -79,9 +91,12 @@ def map_svg(title, description, features, key, highlights, bounds, height=540):
     for feature in features:
         name = feature["properties"].get(key, "")
         geom = shape(feature["geometry"])
+        if title == "United States" and name == "Hawaii" and geom.geom_type == "MultiPolygon":
+            # Focus the inset on the principal islands, rather than the distant northwest chain.
+            geom = MultiPolygon([polygon for polygon in geom.geoms if polygon.centroid.x > -162])
         # Keep the SVG light while preserving the outlines at this display size.
         geom = geom.simplify(0.08 if title == "World" else 0.018, preserve_topology=True)
-        path = geometry_path(geom, project)
+        path = geometry_path(geom, inset_project(name) if title == "United States" else project)
         if not path:
             continue
         fill = COLORS.get(highlights.get(name, "land"), COLORS["land"])
@@ -91,6 +106,11 @@ def map_svg(title, description, features, key, highlights, bounds, height=540):
             f'<path data-region={quoteattr(name)} d="{path}" fill="{fill}" fill-rule="evenodd" '
             f'stroke="{stroke}" stroke-width="{stroke_width}" stroke-linejoin="round"><title>{escape(name)}</title></path>'
         )
+    if title == "United States":
+        items.extend([
+            '<text x="55" y="410" fill="#344b55" font-family="Arial,sans-serif" font-size="17">Alaska</text>',
+            '<text x="375" y="440" fill="#344b55" font-family="Arial,sans-serif" font-size="17">Hawaii</text>',
+        ])
     items.append('</svg>')
     return "\n".join(items) + "\n"
 
@@ -112,13 +132,13 @@ def main():
     highlights = highlights_from_csv()
     maps = [
         ("world.svg", "World", "Countries colored by hometown, lived, or travel category.",
-         countries, "ADMIN", highlights["world"], (-170, -58, 190, 83), 490),
+         countries, "ADMIN", highlights["world"], (-170, -58, 190, 83), 550),
         ("china.svg", "China", "Provinces colored by hometown, lived, or travel category.",
          china_regions,
          "name", highlights["china"], (73, 18, 135, 54), 550),
         ("usa.svg", "United States", "States colored by hometown, lived, or travel category.",
          [f for f in regions if f["properties"].get("admin") == "United States of America"],
-         "name", highlights["usa"], (-126, 24, -66, 50), 520),
+         "name", highlights["usa"], (-126, 24, -66, 50), 550),
     ]
     for filename, *args in maps:
         destination = OUTPUT / filename

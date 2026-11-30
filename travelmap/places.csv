@@ -1,5 +1,6 @@
 map,region,category
 world,China,hometown
+world,Taiwan,hometown
 world,United States of America,lived
 world,Singapore,travel
 world,Germany,travel
@@ -27,7 +28,7 @@ china,Tianjin,travel
 china,Chongqing,travel
 china,Hunan,travel
 china,Jiangxi,travel
-china,Shanxi,travel
+china,Shaanxi,travel
 china,Guizhou,travel
 china,Qinghai,travel
 china,Liaoning,travel
