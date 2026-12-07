@@ -4,7 +4,7 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-[NASA ADS records](<https://ui.adsabs.harvard.edu/search/q=docs(library%2FxmjOFxrfRkuPawmB1l3nhQ)&sort=date%20desc%2C%20bibcode%20desc&p_=0>) (October 2026): 600+ citations; h-index 9.
+[SciX/ADS records](<https://ui.adsabs.harvard.edu/search/q=docs(library%2FxmjOFxrfRkuPawmB1l3nhQ)&sort=date%20desc%2C%20bibcode%20desc&p_=0>) (Nov 2026): 700+ citations; h-index 10.
 
 First-author and Major-contribution Papers
 ------------------------------------------
