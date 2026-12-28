@@ -7,11 +7,11 @@ redirect_from:
   - /resume
 ---
 
-[Download CV]({{ '/files/CV_for_web.pdf' | relative_url }})
+[Download CV]({{ '/files/Qiaoya_Wu_CV_2026.pdf' | relative_url }})
 
 <div style="height: 720px; max-height: 75vh; border: 1px solid #d0d7de; border-radius: 4px; overflow: hidden; margin-bottom: 1rem;">
   <iframe
-    src="{{ '/files/CV_for_web.pdf' | relative_url }}"
+    src="{{ '/files/Qiaoya_Wu_CV_2026.pdf' | relative_url }}"
     title="Qiaoya Wu CV"
     width="100%"
     height="100%"

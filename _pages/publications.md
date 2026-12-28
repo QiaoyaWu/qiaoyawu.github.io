@@ -4,11 +4,12 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-[SciX/ADS records](<https://ui.adsabs.harvard.edu/search/q=docs(library%2FxmjOFxrfRkuPawmB1l3nhQ)&sort=date%20desc%2C%20bibcode%20desc&p_=0>) (Nov 2026): 700+ citations; h-index 10.
+[SciX/ADS records](<https://ui.adsabs.harvard.edu/search/q=docs(library%2FxmjOFxrfRkuPawmB1l3nhQ)&sort=date%20desc%2C%20bibcode%20desc&p_=0>) (Dec 2026): 700+ citations; h-index 10.
 
 First-author and Major-contribution Papers
 ------------------------------------------
 
+- **Wu, Q.**, Shen, Y., Zhuang, M. Y., Pan, Z., & Reeves, J. (2026). Near-IR spectroscopy for DESI quasars from Roman first-look grism data. *arXiv preprint arXiv:2612.40201*.
 - **Wu, Q.**, & Shen, Y. (2026). A Catalog of Spectral Properties for DESI DR1 Quasars. arXiv preprint, arXiv:2610.31416 (submitted).
 - **Wu, Q.**, Shen, Y., Done, C., Goad, M. R., & Hagen, S. (2026). Understanding the Broad-line Region of Active Galactic Nuclei with Photoionization. II. Slim Disks, Self-shadowing, and BLR Sizes. arXiv preprint, arXiv:2606.00992 (ApJ accepted).
 - **Wu, Q.**, Shen, Y., Guo, H., et al. (2025). Understanding the Broad-line Region of Active Galactic Nuclei with Photoionization. I. The Moderate-Accretion Regime. *The Astrophysical Journal*, 980(1), 134.

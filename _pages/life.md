@@ -93,6 +93,9 @@ author_profile: true
 
   <div class="nova-gallery" aria-label="Horizontally scrollable photo gallery of Nova the cat">
     <figure>
+      <img src="{{ '/images/nova/with_nova.jpeg' | relative_url }}" alt="Qiaoya holding Nova" style="object-position: 50% 35%;">
+    </figure>
+    <figure>
       <img src="{{ '/images/nova/nova1.jpg' | relative_url }}" alt="Nova the cat">
     </figure>
     <figure>
